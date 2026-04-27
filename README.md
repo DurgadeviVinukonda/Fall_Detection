@@ -33,7 +33,7 @@ Fall Detected
 ---
 
 ## 🛠️ Technologies Used
-- STM32 Microcontroller (STM32F429ZITx)  
+- STM32 Microcontroller (STM32F429ZIT6)  
 - Embedded C  
 - STM32CubeIDE  
 - UART Communication  
